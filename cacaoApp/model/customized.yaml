@@ -1,0 +1,16 @@
+path: /content/drive/My Drive/cocoaPod/
+train: train/ 
+val: valid/ 
+
+# Classes
+names: 
+  0: Mazorca con Phytophthora
+  1: Mazorca con Monilia
+  2: Mazorca Saludable
+
+
+nc: 3
+ 
+
+# Download script/URL (optional)
+download: https://ultralytics.com/assets/coco128.zip
